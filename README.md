@@ -1,6 +1,6 @@
 Shivathmika Racharla
 
-# 💫 About Me:
+#  About Me:
 I build backend systems that help teams find, manage, and use information more effectively. My work spans AI-powered document search, system design, authentication, server infrastructure, and workflow automation. I also work on SEO, business intelligence, and analytics dashboards. I enjoy solving real-world problems by connecting different technologies and making systems more reliable.
 
 
